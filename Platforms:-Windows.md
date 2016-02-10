@@ -14,3 +14,12 @@ and:
 c:\>pip --version
 pip 7.1.2 from c:\python34\lib\site-packages (python 3.4)
 ```
+
+Check that GTK+ is installed correctly:
+```dos
+c:\>python
+Python 3.4.4 (v3.4.4:737efcadf5a6, Dec 20 2015, 20:20:57) [MSC v.1600 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import gi
+>>>
+```
