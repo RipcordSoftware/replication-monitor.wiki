@@ -30,7 +30,7 @@ Install Replication Monitor with pip:
 c:\>pip install replication-monitor
 ```
 
-The Python startup script for Linux does not work on Windows, so to run Replication Monitor enter:
+The Replication Monitor installer writes a startup script to `c:\Python34\Scripts`, assuming this directory is already on your PATH you can run the Replication Monitor as follows:
 ```dos
-python -c "from replication_monitor.replication_monitor import main; main()"
+c:\>replication-monitor
 ```
