@@ -1,3 +1,5 @@
 With Replication Monitor you can backup and restore databases very easily. Select a database, right click and then select `Databases > Backup` - that is it.
 
 Backup/Restore isn't standard CouchDB functionality so what just happened?
+
+Replication Monitor created a local replication task for your database and you'll find you now have a new database with the name prefix `backup$`.
