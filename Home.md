@@ -2,6 +2,8 @@ The Replication Monitor is a GTK+ desktop tool for AvanceDB, CouchDB, PouchDB, I
 
 While Futon and Fauxton are great UIs for basic database management they aren't so good for managing multiple boxes, replicating databases and a bunch of other trivial housekeeping stuff.
 
+![Replication Monitor main window](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-debian8.png)
+
 Replication Monitor is good for:
 * Replicating multiple databases across many servers
 * Handling multiple account credentials (we inject this into replication jobs for you)
