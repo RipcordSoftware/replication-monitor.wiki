@@ -14,5 +14,6 @@ brew install pygobject3 --with-python3
 
 You should now be ready to go:
 ```
+pip3 install replication-monitor
 replication-monitor
 ```
