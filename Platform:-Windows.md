@@ -1,3 +1,5 @@
+![Replication Monitor running on Windows](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-ms-windows.png)
+
 The Replication Monitor will run on Windows with some encouragement. In fact it runs rather well. Follow these steps:
 * Install Python 3.4: https://www.python.org/ftp/python/3.4.4/python-3.4.4.amd64.msi
 * Install PyGObject: https://sourceforge.net/projects/pygobjectwin32/files/pygi-aio-3.18.2_rev4-setup.exe/download
