@@ -2,4 +2,4 @@ With Replication Monitor you can backup and restore databases very easily. Selec
 
 Backup/Restore isn't standard CouchDB functionality so what just happened?
 
-Replication Monitor created a local replication task for your database and you'll find you now have a new database with the name prefix `backup$`.
+Replication Monitor created a local replication task for your database and you'll find you now have a new database with the name prefix `backup$`. So if you had selected to backup `mystuff` you'll now have `backup$mystuff` which is a copy of the original database.
