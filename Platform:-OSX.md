@@ -1,3 +1,5 @@
+![Replication Monitor running on OSX](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-osx.png)
+
 To run Replication Monitor on OSX you will need to install `brew`:
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
