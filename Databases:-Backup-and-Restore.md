@@ -6,4 +6,4 @@ Replication Monitor created a local replication task for your database and you'l
 
 If you use `curl` with CouchDB you'll now be saying "*this is old news, I've been doing that kind of thing for years*". Yup, small labour save right? Ok now select all the databases (ctrl+a) and right click - you can backup *all* the selected databases by clicking on `Backup` this time.
 
-Restoring is also easy, select a backup database (a database with the name prefix `backup$`) and right click and then select `Database > Restore` and replication task will restore your database.
+Restoring is also easy, select a backup database (a database with the name prefix `backup$`) and right click and then select `Database > Restore` and replication task will a restore your database.
