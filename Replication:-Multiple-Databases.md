@@ -1,5 +1,5 @@
 Replication Monitor can replicate multiple databases to multiple targets with a couple of clicks. 
 
-Say you want to replicate databases `aaa`, `bbb` and `ccc` to target servers `web1`, `web2` and `web3`. This is as easy as selecting those databases, right clicking and selecting `Replication > New`, entering the server names clicking Add after each then clicking `Replicate`.
+Say you want to replicate databases `aaa`, `bbb` and `ccc` to target servers `web1`, `web2` and `web3`. This is as easy as selecting those databases, right clicking and selecting `Replication > New`, entering the server names clicking `Add` after each then clicking `Replicate`.
 
 ![Replicate mutltiple databases to multiple targets](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-batch-replication.png)
