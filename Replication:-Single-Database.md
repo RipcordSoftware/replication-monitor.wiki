@@ -9,3 +9,8 @@ Replication options are:
 * Continuous - all existing documents and any future changes are written to the target database(s). If this option is not selected the replication task finishes once all the documents in the database are replicated.
 * Create - creates the database on the target system when replication starts.
 * Drop First - Replication Monitor will drop the target database before creating the replication task.
+
+Examples:
+* You can replicate the database `myolddb` to the new local database `mynewdb`
+* You can replicate the database `customers` to the remote database `http://other.server.com as `customers`
+* You can replicate the database `accounts` to the remote databases `http://www1.server.com` and `http2://www.server.com`
