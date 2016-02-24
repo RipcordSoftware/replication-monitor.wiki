@@ -14,4 +14,10 @@ At some point we plan to add:
 * replicate only docs, only designs or any any custom replication filter JavaScript code
 
 ## How it works
-Replication Monitor does not actually perform any replication. It writes a document to the special `_replicator` database which causes CouchDB, PouchDB or Cloudant to start a replication task. The CouchDB team explain it well on their [web site](http://docs.couchdb.org/en/1.6.1/replication/intro.html).
+Replication Monitor does not actually perform any replication. It writes a document to the special `_replicator` database which causes CouchDB, PouchDB or Cloudant to start a replication task. The document looks something like this:
+
+```json
+{ source: "mydb", target: "http://remote.server.com:5984/mydb", create: true, continuous: true }
+```
+
+The CouchDB team explain it well on their [web site](http://docs.couchdb.org/en/1.6.1/replication/intro.html).
