@@ -1,1 +1,1 @@
-Yes, this is blank!
+![Replicate a database to multiple targets](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-multiple-targets.png)
