@@ -1,1 +1,1 @@
-42?
+![Replication remote databases](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-from-remote.png)
