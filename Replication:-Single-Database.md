@@ -10,7 +10,7 @@ Replication options are:
 * Create - creates the database on the target system when replication starts.
 * Drop First - Replication Monitor will drop the target database before creating the replication task.
 
-Examples:
+## Examples:
 * You can replicate the database `myolddb` to the new local database `mynewdb`
 * You can replicate the database `customers` to the remote database `http://other.server.com as `customers`
 * You can replicate the database `accounts` to the remote databases `http://www1.server.com` and `http2://www.server.com`
