@@ -2,4 +2,4 @@ Replication Monitor can replicate any remote database to the local instance. Jus
 
 ![Replication remote databases](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-from-remote.png)
 
-Enter the name and port of the remote server and click `Connect`, the dialog will be show the names of the databases on the remote system. Placing a check mark next to a database in the list will replicate that database to the local system.
+Enter the name and port of the remote server and click `Connect`, the dialog will show the names of the databases on the remote system. Placing a check mark next to a database in the list will replicate that database to the local system when you click the `Replicate` button.
