@@ -1,1 +1,3 @@
-This is intentionally blank!
+Setting revisions limits with `curl` is pretty easy. With Replication Monitor we wanted to be able to set all dbs to the limits we wanted without mucking about with `bash` or `local.ini`.
+
+Select the database you want to update, right click and select `Database > Revisions` and then select the revision value from the popup menu. You can select from 1, 10, 100 or 1000. If want some other value `git clone` and then PR a change.
