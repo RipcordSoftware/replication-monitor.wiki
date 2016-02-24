@@ -21,7 +21,9 @@ Replication Monitor does not actually perform any replication. It writes a docum
     "source": "mydb", 
     "target": "http://remote.server.com:5984/mydb", 
     "create": true, 
-    "continuous": true }
+    "continuous": true 
+}
 ```
+You can view replication documents in Futon or Fauxton by navigating to the `_replicator` database.
 
 The CouchDB team explain it well on their [web site](http://docs.couchdb.org/en/1.6.1/replication/intro.html).
