@@ -5,11 +5,11 @@ While Futon and Fauxton are great UIs for basic database management they aren't 
 ![Replication Monitor main window](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-debian8.png)
 
 Replication Monitor is good for:
-* Replicating multiple databases across many servers
+* [Replicating multiple databases](https://github.com/RipcordSoftware/replication-monitor/wiki/Replication:-Multiple-Databases) across many servers
 * Handling multiple account credentials (we inject this into replication jobs for you)
-* Deleting multiple databases
-* Compacting multiple databases
-* Backing up and restoring databases
+* [Deleting](https://github.com/RipcordSoftware/replication-monitor/wiki/Databases:-New-and-Delete) multiple databases
+* [Compacting](https://github.com/RipcordSoftware/replication-monitor/wiki/Databases:-Compact) multiple databases
+* [Backing up and restoring](https://github.com/RipcordSoftware/replication-monitor/wiki/Databases:-Backup-and-Restore) databases
 
 Replication can be as easy as selecting a group of databases and dragging them on to the target server window.
 
