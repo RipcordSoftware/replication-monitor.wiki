@@ -11,6 +11,7 @@ At some point we plan to add:
 * delete any replication job
 * show replication performance stats (docs/sec, etc.)
 * clear out old replication jobs (errored, completed, etc.) from the _replicator database
+* replicate only docs, only designs or any any custom replication filter JavaScript code
 
 ![Replicate a database to multiple targets](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-multiple-targets.png)
 
