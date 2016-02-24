@@ -13,4 +13,4 @@ Replication options are:
 ## Examples:
 * You can replicate the database `myolddb` to the new local database `mynewdb`
 * You can replicate the database `customers` to the remote database `http://other.server.com` as `customers`
-* You can replicate the database `accounts` to the remote servers `http://www1.server.com` and `http2://www.server.com`
+* You can replicate the database `accounts` to the remote servers `http://www1.server.com` and `http://www2.server.com`
