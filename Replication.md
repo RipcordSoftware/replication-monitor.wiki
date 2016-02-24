@@ -7,12 +7,6 @@ In Replication Monitor you can:
 * replications can be one-shot or [continuous](https://github.com/RipcordSoftware/replication-monitor/wiki/Replication:-Options)
 * you can elect to [drop](https://github.com/RipcordSoftware/replication-monitor/wiki/Replication:-Options) the target database before replication or create the target if required
 
-At some point we plan to add:
-* delete any replication job
-* show replication performance stats (docs/sec, etc.)
-* clear out old replication jobs (errored, completed, etc.) from the _replicator database
-* replicate only docs, only designs or any any custom replication filter JavaScript code
-
 ## How it works
 Replication Monitor does not actually perform any replication. It writes a document to the special `_replicator` database which causes CouchDB, PouchDB or Cloudant to start a replication task. The document looks something like this:
 
