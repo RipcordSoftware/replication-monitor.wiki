@@ -2,7 +2,7 @@
 
 The Replication Monitor will run on Windows with some encouragement. In fact it runs rather well. Follow these steps:
 * Install Python 3.4: https://www.python.org/ftp/python/3.4.4/python-3.4.4.amd64.msi
-* Install PyGObject: https://sourceforge.net/projects/pygobjectwin32/files/pygi-aio-3.18.2_rev4-setup.exe/download
+* Install PyGObject: http://ufpr.dl.sourceforge.net/project/pygobjectwin32/pygi-aio-3.18.2_rev6-setup.exe
 
 During installation you'll need to tell PyGObject which directory you installed Python in, this is most likely `c:\Python34`. 
 
