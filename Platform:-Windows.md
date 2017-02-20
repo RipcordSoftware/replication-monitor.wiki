@@ -1,3 +1,10 @@
+You can download installers for Windows from the releases page:
+https://github.com/RipcordSoftware/replication-monitor/releases
+
+The information below is out of date but is left here for those wanting to run from pypi.
+
+***
+
 ![Replication Monitor running on Windows](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-ms-windows.png)
 
 The Replication Monitor will run on Windows with some encouragement. In fact it runs rather well. Follow these steps:
