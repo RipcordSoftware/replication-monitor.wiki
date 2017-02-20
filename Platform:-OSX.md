@@ -1,3 +1,11 @@
+On OSX/macOS Replication Monitor can now be installed via `brew`:
+
+`brew install ripcordsoftware/packages/replication-monitor'
+
+The following text is left for those wanting to install by hand.
+
+***
+
 ![Replication Monitor running on OSX](http://cdn.ripcordsoftware.com/images/replication-monitor/replication-monitor-osx.png)
 
 To run Replication Monitor on OSX you will need to install `brew`:
