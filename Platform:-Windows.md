@@ -1,7 +1,7 @@
 You can download installers for Windows from the releases page:
 https://github.com/RipcordSoftware/replication-monitor/releases
 
-The information below is out of date but is left here for those wanting to run from pypi.
+The information below is out of date but is left here for those wanting to run from `pypi`.
 
 ***
 
